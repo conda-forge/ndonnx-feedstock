@@ -1,5 +1,5 @@
 context:
-  version: "0.23.1"
+  version: "0.24.0"
 
 package:
   name: ndonnx
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/n/ndonnx/ndonnx-${{ version }}.tar.gz
-    sha256: a4e7bd4c63ac51b4484829b84a3ad998260678e228bf8e068f0889ec83484e8a
+    sha256: f5414e44d38c3f367422ff13d108716458b61fba66d31a0fc8ad92dcbf80c5b1
 
 build:
   script: ${{ PYTHON }} -m pip install .
